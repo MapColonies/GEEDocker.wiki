@@ -5,7 +5,8 @@
 ### GeoWebCache - [User Manual](https://docs.geoserver.org/stable/en/user/geowebcache/index.html)
 
 **Tile caching:**
-- Which layers in GeoServer are also available as tiled (cached) layers.
-- Sets the global options for the caching service
-- Available gridsets for the tile caches, with the ability to add, edit, and delete.
-- sets the options for tile cache management on disk
+- [Tile Layers](https://docs.geoserver.org/stable/en/user/geowebcache/webadmin/layers.html#gwc-webadmin-layers) - Which layers in GeoServer are also available as tiled (cached) layers.
+- [Caching Defaults](https://docs.geoserver.org/stable/en/user/geowebcache/webadmin/defaults.html#gwc-webadmin-defaults) - Sets the global options for the caching service
+- [GridSets](https://docs.geoserver.org/stable/en/user/geowebcache/webadmin/gridsets.html#gwc-webadmin-gridsets) - Available gridsets for the tile caches, with the ability to add, edit, and delete.
+- [Disk Quotas](https://docs.geoserver.org/stable/en/user/geowebcache/webadmin/diskquotas.html#gwc-webadmin-diskquotas) - Sets the options for tile cache management on disk
+- [BlobStores](https://docs.geoserver.org/stable/en/user/geowebcache/webadmin/blobstores.html#gwc-webadmin-blobstores) - Configure how and where GeoWebCache will store its cached data
