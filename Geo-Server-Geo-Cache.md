@@ -16,3 +16,8 @@
 **Using GWC:**
 - Enabled direct integration with WMS 
 - Configure how to use gwc endpoint with wms request _'/gwc/service/wms'_
+- Automate the process of requesting tiles from the initial requests by 'seed' the cache
+- Support for custom projection
+- In-Memory cache - Disabled by default, must first be configured to use it - [Configure in-memory cache](https://docs.geoserver.org/stable/en/user/geowebcache/webadmin/defaults.html#gwc-webadmin-defaults)
+  
+
