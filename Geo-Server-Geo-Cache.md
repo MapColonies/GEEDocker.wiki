@@ -1,6 +1,6 @@
 
 ***
-## **Caching of WMS tiles - way to increase performance:**3
+### Caching of WMS tiles - way to increase performance
 
 # GeoWebCache
 
