@@ -1,5 +1,4 @@
 
-***
 ## Caching of WMS tiles - way to increase performance
 
 ### GeoWebCache - [User Manual](https://docs.geoserver.org/stable/en/user/geowebcache/index.html)
@@ -10,3 +9,10 @@
 - [GridSets](https://docs.geoserver.org/stable/en/user/geowebcache/webadmin/gridsets.html#gwc-webadmin-gridsets) - Available gridsets for the tile caches, with the ability to add, edit, and delete.
 - [Disk Quotas](https://docs.geoserver.org/stable/en/user/geowebcache/webadmin/diskquotas.html#gwc-webadmin-diskquotas) - Sets the options for tile cache management on disk
 - [BlobStores](https://docs.geoserver.org/stable/en/user/geowebcache/webadmin/blobstores.html#gwc-webadmin-blobstores) - Configure how and where GeoWebCache will store its cached data
+
+
+***
+
+**Using GWC:**
+- Enabled direct integration with WMS 
+- 
