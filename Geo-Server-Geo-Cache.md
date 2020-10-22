@@ -19,5 +19,6 @@
 - Automate the process of requesting tiles from the initial requests by 'seed' the cache
 - Support for custom projection
 - In-Memory cache - Disabled by default, must first be configured to use it - [Configure in-memory cache](https://docs.geoserver.org/stable/en/user/geowebcache/webadmin/defaults.html#gwc-webadmin-defaults)
+- Seeding 
   
 
