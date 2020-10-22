@@ -15,4 +15,4 @@
 
 **Using GWC:**
 - Enabled direct integration with WMS 
-- 
+- Configure how to use gwc endpoint with wms request _'/gwc/service/wms'_
