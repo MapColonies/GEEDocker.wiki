@@ -23,7 +23,7 @@
 
 
 ***
-ImageMosaic Plugin
+**ImageMosaic Plugin**
 
 - Load rasters(GeoTiffs/Gpkgs as image mosaic)
   
