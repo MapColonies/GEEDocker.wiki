@@ -26,5 +26,14 @@
 **ImageMosaic Plugin**
 
 - Load GeoTiffs into ImageMosaic
-  
+
+
+***
+
+  ## TODO
+
+- Test WMS with GeoWebCache to see any improvment after cached is configured (Jmeter) 
+- Check if ImageMusaic is useful for our needs.
+
+
 
