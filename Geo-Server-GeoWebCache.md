@@ -32,7 +32,7 @@
 
   ## TODO
 
-- Test preformance of WMS with GeoWebCache. 
+- Test preformance of WMS with GeoWebCache (Jmeter). 
 - Decide if ImageMusaic is usefull for our needs.
 
 
