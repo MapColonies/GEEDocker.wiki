@@ -32,8 +32,8 @@
 
   ## TODO
 
-- Test WMS with GeoWebCache to see any improvment after cached is configured (Jmeter) 
-- Check if ImageMusaic is useful for our needs.
+- Test reformance of WMS with GeoWebCache. 
+- Decide if ImageMusaic is useful for our needs.
 
 
 
