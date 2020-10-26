@@ -25,7 +25,7 @@
 ***
 **ImageMosaic Plugin**
 
-- Load GeoTiffs into ImageMosaic
+- Load GeoTiffs into [https://docs.geoserver.org/stable/en/user/data/raster/imagemosaic/](ImageMosaic)
 
 
 ***
