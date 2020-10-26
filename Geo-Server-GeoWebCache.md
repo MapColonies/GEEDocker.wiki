@@ -13,7 +13,7 @@
 
 ***
 
-**Using GWC:**
+**Using GWC (GeoWebCache)**
 - Enabled direct integration with WMS 
 - Configure how to use gwc endpoint with wms request _'/gwc/service/wms'_
 - Automate the process of requesting tiles from the initial requests by 'seed' the cache
