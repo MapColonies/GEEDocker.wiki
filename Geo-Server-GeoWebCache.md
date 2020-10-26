@@ -32,7 +32,7 @@
 
   ## TODO
 
-- Test reformance of WMS with GeoWebCache. 
+- Test preformance of WMS with GeoWebCache. 
 - Decide if ImageMusaic is useful for our needs.
 
 
