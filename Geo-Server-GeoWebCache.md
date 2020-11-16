@@ -27,6 +27,23 @@
 
 - Load GeoTiffs into [ImageMosaic](https://docs.geoserver.org/stable/en/user/data/raster/imagemosaic/) , [REST](https://docs.geoserver.org/latest/en/user/rest/imagemosaic.html)
 
+ImageMosaic REST Api
+
+**Create new mosaic**
+
+Content-Type text/plain
+PUT file:///path/to/folder
+http://localhost:8080/geoserver/rest/workspaces/cite/coveragestores/{Mosaic-Name}/external.imagemosaic
+
+Update existing mosaic - Harvest (or reharvest) a single file into the mosaic 
+
+Content-Type text/plain
+POST file:///path/to/file/
+http://localhost:8080/geoserver/rest/workspaces/cite/coveragestores/{Existing-Mosaic-Name}/external.imagemosaic
+
+
+
+
 
 ***
 
