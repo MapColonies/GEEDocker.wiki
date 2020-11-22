@@ -64,6 +64,9 @@ PUT
 Mosiac Masks:
 [RasterSymbolizer](https://docs.geoserver.org/latest/en/user/styling/sld/reference/rastersymbolizer.html)
 
+May be the answer for range values to transprent
+https://gis.stackexchange.com/questions/201702/how-to-cut-grey-value-out-of-range-colors-on-a-raster-image-color-ramp
+
 
 
 
