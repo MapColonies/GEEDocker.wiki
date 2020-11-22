@@ -41,6 +41,20 @@ Content-Type text/plain
 POST file:///path/to/file/
 http://localhost:8080/geoserver/rest/workspaces/cite/coveragestores/{Existing-Mosaic-Name}/external.imagemosaic
 
+Output/Input transparent color by api: 
+example:
+http://localhost:8080/geoserver/rest/workspaces/cite/coveragestores/tompson/coverages/tompson.xml
+<coverage>
+<parameters>
+<entry>
+<string>OutputTransparentColor</string>
+<string>#000000</string>
+</entry>
+</parameters>
+</coverage>
+text/xml
+PUT
+
 
 
 
