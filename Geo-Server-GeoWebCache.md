@@ -47,10 +47,10 @@ http://localhost:8080/geoserver/rest/workspaces/cite/coveragestores/{Existing-Mo
 
 ***
 
-  ## TODO
+Mosiac Masks:
+[RasterSymbolizer](https://docs.geoserver.org/latest/en/user/styling/sld/reference/rastersymbolizer.html)
 
-- Test preformance of WMS with GeoWebCache (Jmeter). 
-- Decide if ImageMusaic is usefull for our needs.
+
 
 
 
