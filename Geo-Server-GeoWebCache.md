@@ -35,7 +35,7 @@ header: Content-Type text/plain
 PUT file:///path/to/folder
 http://localhost:8080/geoserver/rest/workspaces/cite/coveragestores/{Mosaic-Name}/external.imagemosaic
 
-Update existing mosaic - Harvest (or reharvest) a single file into the mosaic 
+**Update existing mosaic - Harvest (or reharvest) a single file into the mosaic **
 
 header: Content-Type text/plain
 POST file:///path/to/file/
@@ -64,7 +64,8 @@ header: text/xml
 
 Mosiac Masks:
 [RasterSymbolizer](https://docs.geoserver.org/latest/en/user/styling/sld/reference/rastersymbolizer.html)
-
+Style can be define by SLD (Styled Layer Descriptor) file and use it in url:
+`localhost:8080/geoserver/.../.../?.../**style={sld_filename}`**
 May be the answer for range values to transprent
 https://gis.stackexchange.com/questions/201702/how-to-cut-grey-value-out-of-range-colors-on-a-raster-image-color-ramp
 
