@@ -24,26 +24,26 @@
 
 ***
 **ImageMosaic Plugin**
-_**API:**_
+
 - Load GeoTiffs into [ImageMosaic](https://docs.geoserver.org/stable/en/user/data/raster/imagemosaic/) , [REST](https://docs.geoserver.org/latest/en/user/rest/imagemosaic.html)
 
-ImageMosaic REST Api
+ImageMosaic **_ REST Api_**
 
 **Create new mosaic**
 
-Content-Type text/plain
+header: Content-Type text/plain
 PUT file:///path/to/folder
 http://localhost:8080/geoserver/rest/workspaces/cite/coveragestores/{Mosaic-Name}/external.imagemosaic
 
 Update existing mosaic - Harvest (or reharvest) a single file into the mosaic 
 
-Content-Type text/plain
+header: Content-Type text/plain
 POST file:///path/to/file/
 http://localhost:8080/geoserver/rest/workspaces/cite/coveragestores/{Existing-Mosaic-Name}/external.imagemosaic
 
-Output/Input transparent color by api: 
+Output/Input transparent color by Api: 
 example:
-http://localhost:8080/geoserver/rest/workspaces/cite/coveragestores/tompson/coverages/tompson.xml
+PUT http://localhost:8080/geoserver/rest/workspaces/cite/coveragestores/tompson/coverages/tompson.xml
 `<coverage>
 <parameters>
 <entry>
@@ -52,8 +52,9 @@ http://localhost:8080/geoserver/rest/workspaces/cite/coveragestores/tompson/cove
 </entry>
 </parameters>
 </coverage>`
-text/xml
-PUT
+header: text/xml
+
+
 
 
 
