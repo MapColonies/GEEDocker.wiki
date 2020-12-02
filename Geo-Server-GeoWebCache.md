@@ -65,7 +65,7 @@ header: text/xml
 Mosiac Masks:
 [RasterSymbolizer](https://docs.geoserver.org/latest/en/user/styling/sld/reference/rastersymbolizer.html)
 Style can be define by SLD (Styled Layer Descriptor) file and use it in url:
-`localhost:8080/geoserver/.../.../?.../**style={sld_filename}`**
+`localhost:8080/geoserver/.../.../?...&style={sld_filename}`
 May be the answer for range values to transprent
 https://gis.stackexchange.com/questions/201702/how-to-cut-grey-value-out-of-range-colors-on-a-raster-image-color-ramp
 
