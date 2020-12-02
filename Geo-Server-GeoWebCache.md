@@ -70,7 +70,7 @@ Style can be define by [SLD](https://docs.geoserver.org/stable/en/user/styling/s
 
 
 OPTION 2:
-connection params are available while publish a new ImageMosaic: ![Loading image..](https://github.com/MapColonies/GEEDocker/issues/38#issuecomment-737153017)
+connection params are available while publish a new ImageMosaic: [Link](https://github.com/MapColonies/GEEDocker/issues/38#issuecomment-737153017)
 
 
 
