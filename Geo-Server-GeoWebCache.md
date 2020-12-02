@@ -62,7 +62,8 @@ header: text/xml
 
 ***
 
-Mosiac Masks:
+**Mosiac Masks:**
+
 [RasterSymbolizer](https://docs.geoserver.org/latest/en/user/styling/sld/reference/rastersymbolizer.html)
 Style can be define by [SLD](https://docs.geoserver.org/stable/en/user/styling/sld/introduction.html) (Styled Layer Descriptor) file and use it in url:
 `localhost:8080/geoserver/.../.../?...&style={sld_filename}`
