@@ -72,6 +72,20 @@ Style can be define by [SLD](https://docs.geoserver.org/stable/en/user/styling/s
 OPTION 2:
 connection params are available while publish a new ImageMosaic: [Link](https://github.com/MapColonies/GEEDocker/issues/38#issuecomment-737153017)
 
+***
+
+**Layer's Order:**
+
+Layer's render order can be define in the 'indexer.properties' file.
+in order to declare it, we have to set an attribute, example:
+`PropertyCollectors=CRSExtractorSPI(crs),ResolutionExtractorSPI(resolution)`
+ 
+Click for more [Property Collectors](https://git.infosys.ifv.systems/Dmitri.Sirobokov/geoserver_fork/-/blob/aabaa26a33eb3dd25fbfa0341f139542ff9cafdc/doc/en/user/source/data/raster/imagemosaic/configuration.rst) options
+
+
+
+
+
 
 
 
