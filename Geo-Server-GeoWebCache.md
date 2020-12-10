@@ -76,11 +76,23 @@ connection params are available while publish a new ImageMosaic: [Link](https://
 
 **Layer's Order:**
 
+Option 1:
+
 Layer's render order can be define in the 'indexer.properties' file.
 in order to declare it, we have to set an attribute, example:
 `PropertyCollectors=CRSExtractorSPI(crs),ResolutionExtractorSPI(resolution)`
  
 Click for more [Property Collectors](https://git.infosys.ifv.systems/Dmitri.Sirobokov/geoserver_fork/-/blob/aabaa26a33eb3dd25fbfa0341f139542ff9cafdc/doc/en/user/source/data/raster/imagemosaic/configuration.rst) options
+
+Option 2:
+
+[Layer Groups](https://docs.geoserver.org/latest/en/user/data/webadmin/layergroups.html) , 
+in order to define the layers render order, we can use 'layer group' to manage it.
+
+[REST Api](https://docs.geoserver.org/latest/en/user/rest/layergroups.html)
+
+
+
 
 
 
