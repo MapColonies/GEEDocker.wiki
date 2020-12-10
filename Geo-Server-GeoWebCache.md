@@ -73,7 +73,8 @@ OPTION 2:
 connection params are available while publish a new ImageMosaic: [Link](https://github.com/MapColonies/GEEDocker/issues/38#issuecomment-737153017)
 
 OPTION 3 (recommended) -
-Use GDAL to build mask with ['nearblack'](https://gdal.org/programs/nearblack.html)
+- Use GDAL to build mask with ['nearblack'](https://gdal.org/programs/nearblack.html)
+- Geoserver supports External/Internal mask per layer - [Raster Mask](https://docs.geoserver.org/latest/en/user/tutorials/imagemosaic_footprint/imagemosaic_footprint.html)
 
 ***
 
