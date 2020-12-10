@@ -72,6 +72,9 @@ Style can be define by [SLD](https://docs.geoserver.org/stable/en/user/styling/s
 OPTION 2:
 connection params are available while publish a new ImageMosaic: [Link](https://github.com/MapColonies/GEEDocker/issues/38#issuecomment-737153017)
 
+OPTION 3 (recommended) -
+Use GDAL to build mask with ['nearblack'](https://gdal.org/programs/nearblack.html)
+
 ***
 
 **Layer's Order:**
