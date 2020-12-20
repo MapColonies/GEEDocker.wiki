@@ -5,7 +5,7 @@ All configurations examples: [link](https://mapproxy.org/docs/latest/configurati
 
 ***
 
-## [Services:](https://mapproxy.org/docs/latest/services.html):
+[Services:](https://mapproxy.org/docs/latest/services.html)
 
 The following services are available:
 
