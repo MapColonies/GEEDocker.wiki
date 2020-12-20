@@ -117,6 +117,8 @@ _  combined_caches:
 
 ## performance tests:
 
+_local gkpg:_
+
 **wms: 41ms avg**
 
 **wmts test with only 1 tiles requests (1158 request in 2 min) 3ms avg**
