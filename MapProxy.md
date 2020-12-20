@@ -5,7 +5,7 @@ All configurations examples: [link](https://mapproxy.org/docs/latest/configurati
 
 ***
 
-## services:
+## [Services:](https://mapproxy.org/docs/latest/services.html):
 
 The following services are available:
 
@@ -16,3 +16,42 @@ The following services are available:
    - Keyhole Markup Language (OGC KML)
 
    - Web Map Tile Services (WMTS)
+
+***
+[Sources:](https://mapproxy.org/docs/latest/sources.html)
+
+MapProxy supports the following sources:
+
+    - WMS
+
+    - ArcGIS REST API
+
+    - Tiles
+
+    - Mapserver
+
+    - Mapnik
+
+    - Debug
+
+***
+
+[Caches:](https://mapproxy.org/docs/latest/caches.html)
+
+   - file
+
+   - mbtiles
+
+   - sqlite
+
+   - **geopackage** - MapProxy supports read tiles from geopackges (**file system only**)
+
+   - couchdb
+
+   - riak
+
+   - redis
+
+   - **s3** - MapProxy supports read tiles that are stored in S3 (**directory only, gpkg in s3 is not sopported**)
+
+   - compact
