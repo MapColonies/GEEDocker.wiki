@@ -106,9 +106,11 @@ Combined Layers (Mosaic):
 MapProxy can merge layers that are stored (cached, source, etc..)
 example:
 
-_`  combined_caches:
+_  combined_caches:
+
     grids: [somegrid]
-    sources: [somegpkg, somegpkg21]`_ - **Layers are rendered from left to right**
+
+    sources: [somegpkg, somegpkg21]`_ - **Layers are rendered from left to right**_
 
 
 ***
@@ -116,4 +118,5 @@ _`  combined_caches:
 ## performance tests:
 
 **wms: 41ms avg**
+
 **wmts test with only 1 tiles requests (1158 request in 2 min) 3ms avg**
