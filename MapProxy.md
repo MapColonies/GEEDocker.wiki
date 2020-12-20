@@ -68,6 +68,7 @@ MapProxy supports the following sources:
 Combined Layers (Mosaic):
 
 example:
+
 `layers:
   - name: nirsgpkg
     title: somegkpg
