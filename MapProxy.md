@@ -67,43 +67,9 @@ MapProxy supports the following sources:
 
 Combined Layers (Mosaic):
 
+MapProxy can merge layers that are stored (cached, source, etc..)
 example:
 
-_layers:
-  - name: nirsgpkg
-    title: somegkpg
-    sources: [somegpkg]
-  - name: ourgpkg2
-    title: genareted geopackage
-    sources: [somegpkg21]
-  - name: combined_layers
-    title: combined
-    sources: [combined_caches]
-  - name: newdir1
-    title: somenewdir
-    sources: [newdir]
-
-caches:
-  somegpkg:
-    sources: []
+_`  combined_caches:
     grids: [somegrid]
-    format: mixed
-    request_format: image/png
-    upscale_tiles: 15
-    cache:
-      type: geopackage
-      filename: /mapproxy/cache_data/geo.gpkg
-      table_name: O_ihud_w84geo_Nov04_Apr20_gpkg_15_0
-  somegpkg21:
-    sources: []
-    grids: [somegrid]
-    format: mixed
-    request_format: image/png
-    upscale_tiles: 17
-    cache: 
-      type: geopackage
-      filename: /mapproxy/cache_data/overs.gpkg
-      table_name: overs
-  combined_caches:
-    grids: [somegrid]
-    sources: [somegpkg, somegpkg21]_
+    sources: [somegpkg, somegpkg21]`_
