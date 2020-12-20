@@ -9,13 +9,13 @@ All configurations examples: [link](https://mapproxy.org/docs/latest/configurati
 
 The following services are available:
 
-   - Web Map Service (OGC WMS) and WMS-C
+  - Web Map Service (OGC WMS) and WMS-C
 
-   - Tiled Map Services (TMS)
+  - Tiled Map Services (TMS)
 
-   - Keyhole Markup Language (OGC KML)
+  - Keyhole Markup Language (OGC KML)
 
-   - Web Map Tile Services (WMTS)
+  - Web Map Tile Services (WMTS)
 
 ***
 
