@@ -18,6 +18,7 @@ The following services are available:
    - Web Map Tile Services (WMTS)
 
 ***
+
 [Sources:](https://mapproxy.org/docs/latest/sources.html)
 
 MapProxy supports the following sources:
@@ -55,3 +56,7 @@ MapProxy supports the following sources:
    - **s3** - MapProxy supports read tiles that are stored in S3 (**directory only, gpkg in s3 is not sopported**)
 
    - compact
+
+
+***
+
