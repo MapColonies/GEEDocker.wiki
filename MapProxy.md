@@ -60,3 +60,5 @@ MapProxy supports the following sources:
 
 ***
 
+[Seeding](https://mapproxy.org/docs/latest/seed.html) - The MapProxy creates all tiles on demand. To improve the performance for commonly requested areas it is possible to pre-generate these tiles
+
