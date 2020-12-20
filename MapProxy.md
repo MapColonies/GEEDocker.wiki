@@ -56,19 +56,23 @@ MapProxy supports the following sources:
    - **s3** - MapProxy supports read tiles that are stored in S3: (**directory only, gpkg in s3 is not sopported**)
 
      example:
-     define the credentials:
 
-     _`globals:
+    ** define the credentials:**
+
+     _globals:
+
   cache:
+
     s3:
       region_name: us-west-2
+
       profile_name: default
+
       endpoint_url: https://s3.us-west-2.amazonaws.com
-      bucket_name: mapping-images`_
+
+      bucket_name: mapping-images_
       
-    define directory:
-    
-      _caches:
+**  define directory:**
 
   s3test:
 
