@@ -68,14 +68,21 @@ MapProxy supports the following sources:
       
     define directory:
     
-      _`caches:
+      _caches:
+
   s3test:
+
     sources: []
+
     grids: [somegrid]
+
     cache:
+
       type: s3
+
       directory: /geo/
-      directory_layout: tms`_
+
+      directory_layout: tms_
    
 
 
