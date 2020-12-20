@@ -69,7 +69,7 @@ Combined Layers (Mosaic):
 
 example:
 
-`layers:
+_layers:
   - name: nirsgpkg
     title: somegkpg
     sources: [somegpkg]
@@ -106,4 +106,4 @@ caches:
       table_name: overs
   combined_caches:
     grids: [somegrid]
-    sources: [somegpkg, somegpkg21]`
+    sources: [somegpkg, somegpkg21]_
