@@ -108,4 +108,4 @@ example:
 
 _`  combined_caches:
     grids: [somegrid]
-    sources: [somegpkg, somegpkg21]`_
+    sources: [somegpkg, somegpkg21]`_ - **Layers are rendered from left to right**
