@@ -72,4 +72,5 @@ example:
 
 _`  combined_caches:
     grids: [somegrid]
+
     sources: [somegpkg, somegpkg21]`_
