@@ -109,3 +109,11 @@ example:
 _`  combined_caches:
     grids: [somegrid]
     sources: [somegpkg, somegpkg21]`_ - **Layers are rendered from left to right**
+
+
+***
+
+## performance tests:
+
+**wms: 41ms avg**
+**wmts test with only 1 tiles requests (1158 request in 2 min) 3ms avg**
