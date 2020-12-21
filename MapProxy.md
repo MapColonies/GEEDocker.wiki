@@ -117,8 +117,6 @@ _  combined_caches:
 
 ## performance tests:
 
-_local gkpg:_
+**Local gpkg:**
 
-**wms: 41ms avg**
-
-**wmts: tested with only 1 tile requests (1158 request in 2 min) 3ms avg**
+file:///home/shlomiko/Desktop/demos/demo_21_12_20_mapproxy/photos/geoserver_performance_results_img.png
