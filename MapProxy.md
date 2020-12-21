@@ -110,7 +110,7 @@ _  combined_caches:
 
     grids: [somegrid]
 
-    sources: [somegpkg, somegpkg21]`_ - **Layers are rendered from left to right**_
+    sources: [somegpkg, somegpkg21]`_ - **Layer's visual order is from left to right** _
 
 
 ***
