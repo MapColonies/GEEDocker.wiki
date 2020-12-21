@@ -119,4 +119,4 @@ _  combined_caches:
 
 **Local gpkg:**
 
-file:///home/shlomiko/Desktop/demos/demo_21_12_20_mapproxy/photos/geoserver_performance_results_img.png
+![results](https://ibb.co/2qz4cF3)
