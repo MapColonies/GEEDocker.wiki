@@ -119,4 +119,4 @@ _  combined_caches:
 
 **Local gpkg:**
 
-![result](/home/shlomiko/Desktop/demos/demo_21_12_20_mapproxy/photos/geoserver_performance_results_img.png)
+[Performance result](https://github.com/MapColonies/GEEDocker/issues/40#issuecomment-748867624)
