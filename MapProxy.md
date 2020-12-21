@@ -53,7 +53,7 @@ MapProxy supports the following sources:
 
    - redis
 
-   - **s3** - MapProxy supports read tiles that are stored in S3: (**directory only, gpkg in s3 is not sopported**)
+   - **s3** - MapProxy supports read tiles that are stored in S3: (**directory only, ## gpkg in s3 is not sopported**)
 
      example:
 
