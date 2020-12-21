@@ -120,3 +120,12 @@ _  combined_caches:
 **Local gpkg:**
 
 [Performance result](https://github.com/MapColonies/GEEDocker/issues/40#issuecomment-748867624)
+
+
+***
+
+## Recommendatios:
+
+- Consider recode mapproxy supports to read GPKG in S3 (not supported atm).
+- Consider to support read of generated tiles (directory) ** from s3 ** and the consequences of this type of work.
+- 
