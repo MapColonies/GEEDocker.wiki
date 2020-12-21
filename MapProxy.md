@@ -128,4 +128,4 @@ _  combined_caches:
 
 - Consider recode mapproxy supports to read GPKG in S3 (not supported atm).
 - Consider to support read of generated tiles (directory) ** from s3 ** and the consequences of this type of work.
-- 
+- Working with GPKG requires Alpha Channel as part of the data
