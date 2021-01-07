@@ -157,3 +157,5 @@ _  combined_caches:
 
 **MapProxy:**
 - [ ] Is there any limit of layers per mosaic
+
+**Vrt file is necessary for make a virtual mosaic for the discrete layers file and then run gdal2tiles.py to generate the tiles from the whole discete for the all zoom level **
