@@ -130,3 +130,30 @@ _  combined_caches:
 - Consider to support read of generated tiles (directory) ** from s3 ** and the consequences of this type of work.
 - Working with GPKG requires Alpha Channel as part of the data
 - ** MapProxy is an Proxy Tool , it cannot publish a standard raster files that is not a cached structure **
+
+## Workflow Check List Wtih Gdal2Tiles:
+
+**Vrt:**
+- [x] Nodata /  Alpha Channel difference - **Using nodata**
+- [x] Create vrt file from s3 stored tifs - **gdalbuildvrt cannot locate tif files that are stored in s3**
+
+**Gdal2Tiles:**
+- [x] MapProxy render performance
+- [x] Mixed format support? PNG/JPEG - **gdal2tiles supports only png format , theres some community forks to gdal2tiles.py with ability to choose jpeg format but not mixed**
+- [x] Resampling method (average, near, bilinear, cubic, cubicspline, lanczos, antialias, mode, max, min, med, q1, q3) 
+- [x] Type of PNG , Byte etc.. - **RGB Color**
+- [x] Examining the amount of work time at different levels:
+       [x] 0-12: **10min**
+       [x] 13: **9min**
+       [x] 14: **12min**
+       [x] 15: **14min**
+       [x] 16: **18min**
+       [x] 17: **55mins**
+       [x] 18: **3hours**
+      
+
+**Zoom levels & Overviews:**
+- [x] Generate max zoom level according to the resolution level of the layer - **gdal2tiles service will contain some logic to compare resolution level to zoom level tiles requested.**
+
+**MapProxy:**
+- [ ] Is there any limit of layers per mosaic
