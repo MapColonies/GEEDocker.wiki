@@ -159,3 +159,11 @@ _  combined_caches:
 - [ ] Is there any limit of layers per mosaic
 
 **Vrt file is necessary for make a virtual mosaic for the discrete layers file and then run gdal2tiles.py to generate the tiles from the whole discete for the all zoom level **
+
+gdal useful scripts:
+
+gdalbuildvrt:
+gdalbuildvrt -vrtnodata 0 -a_srs EPSG:4326 -r bilinear fullpath/to/create/.vrt fullpath/to/stored/files/*.tif
+
+gdal2tiles:
+gdal2tiles.py nodata.vrt -s EPSG:4326 -z 0-12 -p geodetic --tmscompatible
